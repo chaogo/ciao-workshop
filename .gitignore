@@ -1,0 +1,5 @@
+# Workshop runner state — per-attendee, never commit.
+.workshop-state.json
+
+# Workshop output artifacts produced by attendees during challenges.
+out/
